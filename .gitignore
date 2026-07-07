@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files
+data/
+*.csv
+*.xls
+#*.xlsx
+
+# Sensitive files
+config.json
+credentials.json
+secrets.json
+
+# Playwright
+test-results/
+playwright-report/
+
+# Logs
+logs/
+*.log
